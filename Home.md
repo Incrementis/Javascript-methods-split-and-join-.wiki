@@ -40,7 +40,9 @@ console.log(myNewString);
 
 ## Content
 
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-methods-split-and-join-/blob/master/wiki_images/Figure1.png)
 
 To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
