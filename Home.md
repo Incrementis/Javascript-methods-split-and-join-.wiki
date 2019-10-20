@@ -45,7 +45,7 @@ The user interaction part should look like the content as seen below by starting
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-methods-split-and-join-/blob/master/wiki_images/Figure1.png)
 
 * There should be three pictures with three formulars (Distance, Speed and Acceleration)
-* 🅱️ utton "_SHOW_" would use _**methods**_ split and _**join**_ when pressed
+* 🅱️ utton "_SHOW_" would use methods _**split**_ and _**join**_ when pressed
 * The area "_Formular elements_" should show the seperated formular elements after "_SHOW_" is pressed
 * 🅱️ utton "HIDE" should hide the formular elements in area "_Formular elements_"
 
