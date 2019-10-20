@@ -7,4 +7,5 @@ This knowledge was gained:
 
 Sources:
 
-* 
+* [GeoGebra](https://www.geogebra.org/graphing?lang=en) Copyright © International GeoGebra Institute, 2013, 
+[license](https://www.geogebra.org/license)
